@@ -1,0 +1,49 @@
+  <article>
+    <!DOCTYPE html>
+
+<html lang="en-CA">
+    <head>
+        <meta charset="UTF-8"/>
+        <title></title>
+        <link type="text/css" rel="stylesheet" href="w16_Tuscany.css" />
+  <script type="text/javascript">
+    function showSpecials() {
+      document.getElementById("Popup").classList.remove("hidden");}
+
+    function hideSpecials() {
+      document.getElementById("Popup").classList.add("hidden");}
+  </script>
+
+    </head>
+    <body bgcolor="#c8d9c9">
+       
+        <p class="center-text" style="font-family: 'Times New Roman', Times, serif; font-size: xxx-large;"><strong>A Taste of Tuscany</strong></p>
+        <p class="center-text"style="font-family: 'Times New Roman', Times, serif; font-size: xx-large;">Italian Restaurant</p>
+        <p class="center-text"style="font-family: 'Times New Roman', Times, serif; font-size: large;">234 Arezzo Dining</p>
+        <p class="center-text"style="font-family: 'Times New Roman', Times, serif; font-size: large;">SherwoodPark</p>
+        <ul >
+            <li class="center-text">Fine Italian Dining</li>
+            <li class="center-text">Licensed</li>
+            <li class="center-text">Banquet Room</li>
+            <li class="center-text">Open Daily Until 11pm</li>
+            <li class="center-text">Eat In, Take Out, Delivery</li>  
+            <li class="center-text">Call 780-555-1234</li>   
+            <button class="center-text" onclick="showSpecials()">Show daily specials</button> 
+        </ul>
+    </article>
+    <article id="Popup" >
+
+        <div>   <p class="center-text" style="font-family: 'Times New Roman', Times, serif; font-size: xxx-large;"><strong>Today's Special</strong></p>
+    <p class="center-text" style="font-family: 'Times New Roman', Times, serif; font-size: xx-large;">Valigette (Beef Rolls)</p>
+        
+    <img class="center-text" class="hide"src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWPycW3g9ey2i_j7PLwtSRljHhHEfA5ufy1Q&s"></img><br/>
+    <p class="center-text" style="font-family: 'Times New Roman', Times, serif; font-size: large;">Includes any two of:</p>
+    <ol class="center-text"><li class="center-text">Pasta e Fagioli</li>
+    <li class="center-text">Ravioli Nudi</li>
+    <li class="center-text">Fettuna</li>
+    <li class="center-text">Crostini con Salsiccia</li>
+    <li class="center-text">Ribollita</li></ol>
+    <button onclick="hideSpecials()" class="center-text">HIDE</button>
+</p>
+    </div>
+    </article>
